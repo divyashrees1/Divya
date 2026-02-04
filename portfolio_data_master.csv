@@ -1,0 +1,33 @@
+title,function,ai_type,status,year,value,desc,metrics
+Order Entry,Customer Service,Automation,Live,FY25,$1.2M,Automated processing of incoming customer orders using OCR and RPA.,"95% Accuracy, 12k Hrs Saved"
+Quotations & Returns,Customer Service,Automation,In Progress,FY26,$800K,Streamlining return authorizations and quote generation.,40% faster turnaround
+Delivery Note Creation,Customer Service,Automation,In Progress,FY26,$500K,Auto-generation of legal and shipping delivery documentation.,Reduced manual entry by 80%
+Price Verification & Critical Files Check,Customer Service,Advanced Analytics,Pipeline,FY27,$600K,Real-time auditing of pricing consistency and file integrity.,Risk mitigation: High
+Obsolete PN & Liability Tool,Customer Service,Advanced Analytics,Pipeline,FY27,$400K,Predictive tool for managing end-of-life part numbers.,Inventory waste reduction
+Order Block Removal,Customer Service,Automation,In Progress,FY26,$350K,Logic-based clearing of standard credit or shipping blocks.,Cycle time -15%
+Agent Assist & Conversational AI (MTS/MTO),Customer Service,GenAI,In Progress,FY26,$1.5M,LLM-powered assistant for CS agents to handle complex queries.,CSAT +20%
+Phase 3 Order Intake – AMER & JP,Customer Service,Automation,Pipeline,FY27,$700K,Global expansion of the core automated intake engine.,Global standardization
+Quality Assist Agent for Order Intake,Customer Service,GenAI,Pipeline,FY28,$450K,AI validation of order data against historical patterns.,Error reduction 30%
+Scheduling Attainment,Planning,Advanced Analytics,Live,FY25,$2.5M,Monitoring and optimizing manufacturing schedule compliance.,SLA Attainment 98%
+LA Confirmation,Planning,Automation,In Progress,FY26,$1.2M,Automated confirmation of logistics arrangements.,Touchless confirmation
+Lot Size Optimization,Planning,Advanced Analytics,In Progress,FY26,$3.0M,AI-driven balancing of setup costs vs carrying costs.,Working Capital -5%
+Polaris: E2E Planning,Planning,GenAI,Pipeline,FY27,$5.0M,Generative supply chain visibility and decision platform.,E2E Visibility: 100%
+PR to PO,Planning,Automation,In Progress,FY26,$1.5M,Robotic automation of Purchase Requisition to Order conversion.,PO Cycle time -50%
+Exception Messages,Planning,Advanced Analytics,Pipeline,FY27,$800K,Intelligent filtering of ERP planning alerts.,Planner noise -70%
+Statistical Modelling,Planning,Advanced Analytics,Pipeline,FY28,$1.0M,Deep learning for demand forecasting accuracy.,MAPE improvement 12%
+Inventory Optimization,Logistics,Advanced Analytics,Live,FY25,$6.0M,Multi-echelon inventory positioning strategy.,Inventory Turn +0.8x
+Embedded Agents to Optimize Planning & Inventory,Logistics,GenAI,In Progress,FY26,$4.0M,Agents that dynamically re-order based on lead time shifts.,Stockout reduction 25%
+Duty Model & Prescription,Logistics,Advanced Analytics,In Progress,FY26,$2.5M,Tax and tariff optimization for global shipping routes.,Duty savings $2M/yr
+Pallet & Box Standardization,Logistics,Automation,Pipeline,FY27,$1.5M,Physical automation of packaging specifications.,Freight cube utilization +12%
+RCA & Proactive Management,Logistics,Advanced Analytics,Pipeline,FY27,$2.0M,Root Cause Analysis engine for shipping delays.,On-time Delivery +5%
+Real-time Inventory Tracking & Anomaly Detection,Logistics,GenAI,Pipeline,FY28,$3.0M,Vision and sensor fusion for 24/7 inventory audits.,Shrinkage reduction
+Computer Vision for DC – Unsafe Behavior Detection,Logistics,Advanced Analytics,Pipeline,FY28,$1.0M,Safety monitoring using existing CCTV feeds.,Accident reduction target 40%
+Computer Vision for Safety Monitoring,Safety,Advanced Analytics,In Progress,FY26,$1.5M,Automated alert system for PPE and zone compliance.,Real-time safety alerts
+Lot Size Optimization,IDEA,Advanced Analytics,Pipeline,FY28,$2.0M,Advanced R&D for next-gen manufacturing flexibility.,Efficiency gains
+Lead Time Optimization,IDEA,Advanced Analytics,Pipeline,FY28,$2.5M,Predicting supplier lead time volatility.,Buffer stock optimization
+Master Data Governance,IDEA,GenAI,Pipeline,FY29,$1.5M,AI-driven cleansing of material and vendor masters.,Data accuracy 99%
+Distribution Channel Prescription,IDEA,GenAI,Pipeline,FY29,$3.0M,Prescribing the best route for cost vs speed.,Logistics cost -8%
+Customer Sentiment (Salesforce),IDEA,GenAI,Pipeline,FY30,$1.8M,Sentiment analysis of CRM notes to predict churn.,Retention +10%
+Drop Shipment Enablement,IDEA,Automation,Pipeline,FY29,$2.2M,Automation of third-party direct-to-customer flows.,Lead time -4 days
+CoPQ,IDEA,Advanced Analytics,Pipeline,FY30,$1.7M,Cost of Poor Quality tracking and minimization.,Quality savings $1.7M
+New order,Safety,Automation,Live,FY25,,,
